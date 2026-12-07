@@ -290,7 +290,8 @@ Contact
     Individual-based simulator of pacific bluefin tuna
 -   [`tek2`](https://heavywatal.github.io/tek2):
     Population Genetic Simulation Framework of Transposable Elements
-    [*Genetics* **195**(3):957–967](doi:10.1534/genetics.113.150292)
+    [*Mol. Biol. Evol.* **37**(2) 355--364](https://doi.org/10.1093/molbev/msz220),
+    [*Genetics* **195**(3):957–967](https://doi.org/10.1534/genetics.113.150292)
 -   [`mkrange`](https://github.com/heavywatal/mkrange):
     Simulator used in Bridle et al.
     [*Evol. Appl.* **2019**;00:1–14](https://doi.org/10.1111/eva.12789)
